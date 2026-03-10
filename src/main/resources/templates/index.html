@@ -2,18 +2,20 @@
 <html xmlns:th="http://www.thymeleaf.org">
 <head>
     <title>URL Shortener</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-
-<h2>URL Shortener</h2>
-
-<input type="text" id="url" name="url"
-       placeholder="Enter long URL"
-       style="width:300px"/>
-
-<button onclick="shortenUrl()">Shorten</button>
-
-<p id="result"></p>
+<div class="container">
+    <h2 class="heading">URL Shortener</h2>
+    <div class="input_box">
+        <input class="input" type="text" id="url" name="url"
+        placeholder="Enter long URL"
+        />
+        <button onclick="shortenUrl()">Shorten</button>
+    </div>
+    <p class="result" id="result"></p>
+</div>
 
 <script>
 function shortenUrl() {
